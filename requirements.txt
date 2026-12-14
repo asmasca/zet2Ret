@@ -1,0 +1,13 @@
+# Versions tested (Python 3.10). routines/fused_covariance.py reads spleaf
+# internals, so keep spleaf at the tested version.
+numpy==1.26.4
+scipy==1.14.1
+matplotlib==3.9.2
+pandas==2.2.2
+astropy==6.1.7
+dynesty==3.1.0
+spleaf==2.1.13
+numba==0.66.0
+corner==2.2.2
+PyAstronomy==0.22.0
+tqdm==4.66.5

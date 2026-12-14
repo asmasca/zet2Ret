@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "zet2Ret: code for 'Limits to the presence of giant planets in the zeta2 Ret system'"
+authors:
+  - family-names: "Suárez Mascareño"
+    given-names: "Alejandro"
+preferred-citation:
+  type: article
+  title: "In space there will be no need to scream: Limits to the presence of giant planets in the zeta2 Ret system"
+  authors:
+    - family-names: "Suárez Mascareño"
+      given-names: "Alejandro"
+  year: 2025
+  identifiers:
+    - type: other
+      value: "arXiv:2510.26483"
+  url: "https://arxiv.org/abs/2510.26483"
